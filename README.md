@@ -1,7 +1,6 @@
-# sanjana-analytics
 ### Hi, I'm Sanjana — Data Analyst | SQL · Power BI · Python
 
-- **Background:** 2 years of experience in **Project Operations & Reporting (Project Officer)**, transitioning into full-time **Data & Business Analytics** after completing a **Diploma in Data Science**.
+- **Background:** 2 years of experience in **Project Operations & Reporting (Project Officer) at Amdocs**, transitioning into full-time **Data & Business Analytics** after completing a **Diploma in Data Science**.
 - **Core Stack:** SQL (T-SQL / PostgreSQL), Power BI (DAX, Power Query, Star Schema — *PL-300 in progress*), Python (Pandas, NumPy), Advanced Excel.
 - **Looking for:** Immediate-joiner **Data Analyst / BI Analyst** roles (Remote preferred, open to Pune/Hybrid).
 - **Connect:** [LinkedIn](https://www.linkedin.com/in/sanjana-yadav-151608457/) · Email: [sanjanayadav.it@gmail.com](mailto:sanjanayadav.it@gmail.com)
