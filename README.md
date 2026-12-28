@@ -13,7 +13,7 @@
 
 | Project | Tools Used | Business Problem & Proof |
 | --- | --- | --- |
-| **[SQL Data Warehouse & Star Schema](https://github.com/your-username/sql-data-warehouse-analytics)** | SQL Server, ETL, Star Schema, Power BI | Built Bronze/Silver/Gold Medallion warehouse from ERP & CRM data with automated stored procedures & BI reporting. |
-| **[Project 2 Name](https://github.com/your-username/project-2)** | Power BI, DAX, Excel | *(1-line impact summary + key metric)* |
+| **[SQL Data Warehouse & Star Schema](https://github.com/sanjanaworks05/sql-data-warehouse-analytics)** | SQL Server, ETL, Star Schema, Power BI | Built Bronze/Silver/Gold Medallion warehouse from ERP & CRM data with automated stored procedures & BI reporting. |
+| **[Telco Customer Churn & Revenue Risk Dashboard](https://github.com/sanjanaworks05/telco-customer-churn-dashboard)** | Power BI, DAX, Excel | *(1-line impact summary + key metric)* |
 | **[Project 3 Name](https://github.com/your-username/project-3)** | Python, Pandas, SQL | *(1-line impact summary + key metric)* |
 | **[Project 4 Name](https://github.com/your-username/project-4)** | SQL / Power BI | *(1-line impact summary + key metric)* |
